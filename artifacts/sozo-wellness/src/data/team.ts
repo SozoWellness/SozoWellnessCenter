@@ -15,7 +15,7 @@ export const teamMembers: TeamMember[] = [
   { id: 'leisa-bodway', name: 'Leisa Bodway', role: 'SOZO Ambassador', image: '/images/team/leisa-bodway-fall-2026.jpg' },
   { id: 'lynne-barta', name: 'Lynne Barta', role: 'SOZO Ambassador', image: '/images/team/lynne-barta-fall-2026.jpg' },
   { id: 'lisa-springer', name: 'Lisa Springer', role: 'Client Services', image: '/images/team/lisa-springer-fall-2026.jpg' },
-  { id: 'jt-anderson', name: 'JT Anderson, DC', role: 'Chiropractor', image: '/images/team/jt-anderson.jpg', profileHref: '/chiropractic-care#jt-anderson', practiceNote: 'Independent practitioner with an office inside SOZO Wellness Center.' },
+  { id: 'jt-anderson', name: 'Dr. J.T. Anderson, DC', role: 'Chiropractor', image: '/images/team/jt-anderson.jpg', profileHref: '/chiropractic-care#jt-anderson', practiceNote: 'Independent practitioner with an office inside SOZO Wellness Center.' },
   { id: 'lauren-alvarez-schmitz', name: 'Lauren Alvarez Schmitz, DC', role: 'Chiropractor', image: '/images/team/lauren-alvarez-schmitz.jpg', profileHref: '/chiropractic-care#lauren-alvarez-schmitz' },
   { id: 'kevin-stasney', name: 'Kevin Stasney, MD', role: 'Independent Physician', image: '/images/kevin-stasney-md.jpg', profileHref: '/independent-physicians', practiceNote: 'Years Younger MD is a separate medical practice operating independently of SOZO Wellness Center.' },
   { id: 'cindy-greenberg', name: 'Cindy Greenberg', role: 'Registered Nurse', image: '/images/team/cindy-greenberg-fall-2026.jpg' },

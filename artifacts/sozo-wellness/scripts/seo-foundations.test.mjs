@@ -59,6 +59,24 @@ test('independent physician and chiropractic pages do not claim SOZO provides th
   }
 });
 
+test('Doc JT profile includes his supplied biography and direct contact links', async () => {
+  const html = await built('chiropractic-care');
+  const profile = html.match(/<article id="jt-anderson"[\s\S]*?<\/article>/)?.[0];
+  assert.ok(profile);
+  for (const text of ['Dr. J.T. Anderson, DC', '32 years', 'Parker College of Chiropractic',
+    'Colorado Crush', 'Denver Outlaws', 'Outside the Fence', 'No Bones About It!',
+    'Motion Is Lotion', 'Live an Oily Life', 'Younger Me, Older Me',
+    'USA Pickleball Ambassador', 'Golftastic', 'light-force', 'Independent practitioner']) {
+    assert.ok(profile.includes(text), `Missing supplied detail: ${text}`);
+  }
+  assert.equal((profile.match(/<cite>/g) || []).length, 4);
+  for (const href of ['https://www.jtanderson.biz', 'https://www.youtube.com/@PickleFitDoc',
+    'https://www.facebook.com/docjtanderson', 'tel:+13527206270']) {
+    assert.ok(profile.includes(`href="${href}"`), `Missing contact link: ${href}`);
+  }
+  assert.doesNotMatch(profile, /30 years in practice|352-802-2248/);
+});
+
 test('campaign and review drafts stay out of sitemap and service schema; missing pages remain noindex', async () => {
   const sitemap = await readFile(path.join(root, 'dist/public/sitemap.xml'), 'utf8');
   for (const route of ['resources', 'resources/review', 'enter-to-win', 'giveaway-admin', 'black-friday']) {

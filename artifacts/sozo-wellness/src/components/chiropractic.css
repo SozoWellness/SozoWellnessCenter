@@ -25,6 +25,15 @@
 .cx-label { display: inline-block; padding: 7px 12px; background: #174f4e; color: #f8f5ea; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; border-radius: 3px; }
 .cx-body { min-width: 0; }
 .cx-body h3 { font: 400 clamp(36px, 4vw, 56px)/1.1 'Fraunces', Georgia, serif; letter-spacing: -.015em; margin: 18px 0 8px; color: #133f3e; }
+#jt-anderson-name { font-family: 'DM Sans', Arial, sans-serif; font-weight: 600; letter-spacing: normal; }
+.cx-books { max-width: 680px; margin: 0 0 22px; padding-left: 22px; color: #31564f; font-size: 17px; line-height: 1.75; }
+.cx-books li + li { margin-top: 5px; }
+.cx-contact { max-width: 680px; margin: 26px 0; padding: 22px; background: #fffdf5; border: 1px solid #c5d6cb; border-radius: 4px; }
+.cx-contact h4 { margin: 0 0 12px; color: #143f3d; font: 600 20px/1.4 'DM Sans', Arial, sans-serif; }
+.cx-contact ul { margin: 0; padding: 0; list-style: none; color: #31564f; font-size: 16px; line-height: 1.7; }
+.cx-contact li + li { margin-top: 8px; }
+.cx-contact a { color: #184d4b; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.cx-contact a:focus-visible { outline: 3px solid #2a7771; outline-offset: 4px; }
 .cx-tagline { margin: 0 0 24px; color: #a0693e; font-size: 17px; font-weight: 600; }
 .cx-body > p { color: #31564f; font-size: 17px; line-height: 1.75; max-width: 680px; margin: 0 0 16px; }
 .cx-facts { margin: 26px 0; max-width: 680px; border-top: 1px solid #c5d6cb; }
