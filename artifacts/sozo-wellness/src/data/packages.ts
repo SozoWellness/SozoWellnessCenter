@@ -14,8 +14,8 @@ export type FreedomPackage = {
 export const freedomPackages: FreedomPackage[] = [
   {
     id: 'freedom-6',
-    name: 'Freedom Package — 6 Credits',
-    credits: 6,
+    name: 'Freedom Package — 7 Credits',
+    credits: 7,
     price: 600,
     description: 'A starting point for making time for your wellness.',
   },
