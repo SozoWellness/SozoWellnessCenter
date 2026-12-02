@@ -36,9 +36,16 @@ test('ASEA invitation has the confirmed event details and real RSVP links', asyn
   assert.match(html, /Download flyer \(PNG\)/);
   assert.match(html, /Leisa Bodway/);
   assert.match(html, /Linda &amp; Don Chaney/);
-  assert.match(html, /src="\/images\/partners\/asea\.jpg"/);
+  assert.match(html, /src="\/images\/partners\/asea-redox-two-bottles\.png"/);
   assert.match(html, /src="\/images\/team\/leisa-bodway-fall-2026\.jpg"/);
   assert.match(html, /name="robots" content="noindex, follow"/);
+});
+
+test('ASEA partner uses the approved product photo and preserves the referral link', async () => {
+  const html = await built('products-and-partners');
+  assert.match(html, /src="\/images\/partners\/asea-product-trio-kitchen\.png"/);
+  assert.match(html, /href="https:\/\/aseaglobal\.com\/Darcelle"/);
+  assert.doesNotMatch(html, /src="\/images\/partners\/asea\.jpg"/);
 });
 
 test('therapy pages include readable service headings, service and breadcrumb data', async () => {

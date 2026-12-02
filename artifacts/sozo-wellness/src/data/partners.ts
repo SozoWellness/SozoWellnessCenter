@@ -25,7 +25,7 @@ export const partners: Partner[] = [
     id: 'asea', name: 'ASEA', category: 'Cellular wellness',
     description: 'Redox-focused supplements and topical products developed around cellular wellness, vitality and healthy aging.',
     recommendation: 'We include ASEA for people interested in cellular wellness as part of a broader, inside-out approach to feeling their best.',
-    image: '/images/partners/asea.jpg', imageAlt: 'ASEA wellness products',
+    image: '/images/partners/asea-product-trio-kitchen.png', imageAlt: 'ASEA REDOX bottle, REDOXGold and RENU 28 products on a kitchen countertop',
     href: 'https://aseaglobal.com/Darcelle',
   },
   {

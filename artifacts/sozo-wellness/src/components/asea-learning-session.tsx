@@ -36,7 +36,7 @@ export function AseaLearningSessionPage() {
         </div>
         </div>
         <figure className="ai-hero-visual ai-rise ai-d2">
-          <img src={`${import.meta.env.BASE_URL}images/partners/asea.jpg`} width={546} height={547} alt="A bottle of ASEA with a splash of water and ASEA branding" loading="eager" data-testid="img-asea-product" />
+          <img src={`${import.meta.env.BASE_URL}images/partners/asea-redox-two-bottles.png`} width={640} height={480} alt="Two blue ASEA REDOX bottles with water droplets on a light background" loading="eager" data-testid="img-asea-product" />
         </figure>
       </div>
     </section>
