@@ -14,12 +14,18 @@ function graph(html) {
 }
 
 test('local business and website identities are accurate and linked', async () => {
-  const nodes = graph(await built(''));
+  const html = await built('');
+  const nodes = graph(html);
   const business = nodes.find(n => n['@type'] === 'HealthAndBeautyBusiness');
   assert.equal(business.address.addressLocality, 'Wildwood');
   assert.equal(business.telephone, '+1-352-802-2248');
   assert.equal(nodes.find(n => n['@type'] === 'WebSite').publisher['@id'], business['@id']);
   for (const key of ['aggregateRating', 'review', 'openingHoursSpecification', 'geo', 'priceRange']) assert.equal(business[key], undefined);
+  assert.match(html, /src="\/images\/community\/kids-beating-cancer-the-villages\.png"/);
+  assert.match(html, /href="https:\/\/www\.kidsbeatingcancer\.org\/"/);
+  assert.match(html, /href="#community-sponsorship"/);
+  assert.match(html, /Miracles &amp; Mardi Gras/);
+  assert.match(html, /February 23, 2027/);
 });
 
 test('ASEA invitation has the confirmed event details and real RSVP links', async () => {

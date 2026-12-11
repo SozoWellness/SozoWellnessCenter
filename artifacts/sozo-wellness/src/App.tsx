@@ -47,6 +47,7 @@ import { PerfectDayBookPage, PerfectDayInvitation } from '@/components/perfect-d
 import { JaneBookingLink } from '@/components/jane-booking-link';
 import { HolidayOffersPage } from '@/components/holiday-offers';
 import { AseaLearningSessionPage } from '@/components/asea-learning-session';
+import { CommunitySponsorship, CommunitySponsorshipBanner } from '@/components/community-sponsorship';
 
 const queryClient = new QueryClient();
 const SHOP = 'https://dod.live/darcelleburandt';
@@ -266,6 +267,7 @@ function ServicesList({ limit }: { limit?: number }) {
 
 function Home() {
   return <>
+    <CommunitySponsorshipBanner/>
     <section className="hero"><div className="hero-grid"><div className="hero-copy"><Eyebrow>Whole Life Wellness Coaching · Serving The Villages</Eyebrow><h1 className="serif fade-up">Wellness from the root. <em>For the whole you.</em></h1><p className="fade-up delay-1">Your mental, emotional, physical and spiritual well-being are connected. At SOZO near The Villages, we bring personal guidance, holistic principles, assessments and advanced wellness therapies together—offering you whole life wellness coaching with you at the center.</p><div className="hero-actions fade-up delay-2"><Link href="/request-assessment" className="btn btn-primary" data-testid="link-hero-request">{ASSESSMENT_CTA} <ArrowRight size={17}/></Link><a href="#home-services" className="btn btn-outline" data-testid="link-hero-services">Explore our services <ArrowUpRight size={17}/></a></div></div><div className="hero-photo"><img src="/images/hyperbaric-chamber.png" width="1200" height="896" alt="Two visitors seated inside SOZO Wellness Center’s hyperbaric oxygen chamber" fetchPriority="high"/><div className="hero-photo-label"><strong>Step inside SOZO</strong>Our hyperbaric chamber at SOZO.</div></div></div><span className="hero-index">SOZO WELLNESS CENTER / 01</span></section>
     <BadgeBand/>
     <WholeLifeCoachingPreview/>
@@ -290,6 +292,7 @@ function Home() {
         <div className="home-philosophy-actions"><Link href="/about#whole-person-wellness" className="btn btn-text" data-testid="link-home-philosophy">Our whole-person approach <ArrowRight size={17}/></Link><Link href="/about#team" className="btn btn-outline" data-testid="link-home-team">Meet the Team <ArrowRight size={17}/></Link></div>
       </div>
     </section>
+    <CommunitySponsorship/>
     <CTA/>
   </>;
 }
