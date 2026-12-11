@@ -26,6 +26,10 @@ test('local business and website identities are accurate and linked', async () =
   assert.match(html, /href="#community-sponsorship"/);
   assert.match(html, /Miracles &amp; Mardi Gras/);
   assert.match(html, /February 23, 2027/);
+  assert.match(html, /src="\/images\/research\/8ightlabs-patent-filing\.jpg"/);
+  assert.match(html, /src="\/images\/research\/8ightlabs-us-patent-12817321\.jpg"/);
+  assert.match(html, /href="https:\/\/8ightlabs\.com\/"/);
+  assert.match(html, /Research &amp; Development is coming soon to SOZO Wellness/);
 });
 
 test('ASEA invitation has the confirmed event details and real RSVP links', async () => {
