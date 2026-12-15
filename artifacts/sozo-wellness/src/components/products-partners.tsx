@@ -64,6 +64,12 @@ export function ProductsPartners() {
                       <a className="btn btn-outline" href={`mailto:${EMAIL}?subject=${hwaveSubject}`} data-testid={`link-partner-email-${p.id}`}><Mail size={17} aria-hidden="true" /> Email about H-WAVE</a>
                     </>
                   )}
+                  {p.qrImage && (
+                    <figure className="pp-qr" data-testid={`qr-partner-${p.id}`}>
+                      <img src={p.qrImage} alt={p.qrAlt || `QR code for ${p.name}`} width={104} height={104} loading="lazy" />
+                      <figcaption>{p.qrCaption || 'Scan with your phone camera to browse.'}</figcaption>
+                    </figure>
+                  )}
                 </div>
               </div>
             </li>

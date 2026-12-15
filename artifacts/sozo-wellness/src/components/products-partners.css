@@ -27,7 +27,10 @@
 .pp-card:nth-child(even) .pp-why { border-top-color: #b88355; }
 .pp-why-label { display: block; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #275c58; margin-bottom: 8px; }
 .pp-why p { margin: 0; color: #22534c; font-size: 17px; line-height: 1.7; }
-.pp-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 28px; }
+.pp-actions { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-top: 28px; }
+.pp-qr { display: flex; align-items: center; gap: 14px; margin: 0; padding: 10px 14px 10px 10px; background: #fffdf5; border: 1px solid #d2e1d8; border-radius: 6px; max-width: 310px; }
+.pp-qr img { flex: none; display: block; width: 88px; height: 88px; background: #ffffff; padding: 4px; border: 1px solid #e2e8e3; border-radius: 4px; }
+.pp-qr figcaption { margin: 0; color: #2d4e4a; font-size: 14px; line-height: 1.45; }
 .pp-exclusive { flex-basis: 100%; margin: 0; color: #1d5551; font-size: 16px; line-height: 1.6; }
 .pp-contact { display: flex; flex-wrap: wrap; gap: 14px; }
 @media (max-width: 850px) {

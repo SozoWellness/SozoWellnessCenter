@@ -9,6 +9,9 @@ export type Partner = {
   href?: string;
   clinicOnly?: boolean;
   affiliate?: boolean;
+  qrImage?: string;
+  qrAlt?: string;
+  qrCaption?: string;
 };
 
 // Images and recommendation context: SOZO's existing Products and Partners page.
@@ -36,13 +39,14 @@ export const partners: Partner[] = [
     href: 'https://braintap.com/?afmc=7my&utm_campaign=7my&utm_source=leaddyno&utm_medium=affiliate',
   },
   {
-    id: 'centropix', name: 'CENTROPIX', category: 'Frequency wellness',
-    description: 'Frequency and pulsed electromagnetic field (PEMF) wellness technologies designed around balance, recovery and vitality.',
-    recommendation: 'We recommend exploring CENTROPIX if you are interested in technology-based wellness tools that complement a holistic routine.',
-    image: '/images/partners/centropix.jpg', imageAlt: 'CENTROPIX KLOUD wellness system',
-    // The supplied backoffice.centropix.com/Darcelle returns 404.
-    // This is the public affiliate destination already linked on SOZO's current site.
-    href: 'https://www.centropix.us/sozo/en',
+    id: 'olylife-p90-plus', name: 'OlyLife P90 Plus PEMF', category: 'PEMF & cellular wellness',
+    description: 'The OlyLife P90 Plus PEMF Therapy Machine is designed to support circulation, nerve health, balance, stability and whole-body cellular wellness at home.',
+    recommendation: 'We recommend the OlyLife P90 Plus PEMF unit for clients looking to extend PEMF and cellular wellness support into their daily routine at home, shipped directly to your door through SOZO’s exclusive affiliate link.',
+    image: '/images/partners/olylife-p90-plus.png', imageAlt: 'OlyLife P90 Plus PEMF Therapy Machine',
+    href: 'https://sozo.olylifeglobal.com/',
+    qrImage: '/images/partners/olylife-qr-code.png',
+    qrAlt: 'QR code for SOZO’s OlyLife affiliate store at sozo.olylifeglobal.com',
+    qrCaption: 'Scan with your phone camera to explore OlyLife products.',
   },
   {
     id: 'doc-of-detox', name: 'DOC OF DETOX', category: 'Whole-person wellness',
