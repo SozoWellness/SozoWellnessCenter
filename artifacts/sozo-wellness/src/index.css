@@ -202,6 +202,18 @@ a { color: inherit; text-decoration: none; }
 .page-hero h1 { max-width: 920px; font-size: clamp(54px, 6.7vw, 96px); line-height: 1.1; margin: 26px 0 24px; }
 .page-hero p { max-width: 690px; color: #30574f; font-size: 18px; line-height: 1.7; }
 .page-hero .btn { margin-top: 22px; }
+.page-hero.has-team { padding-bottom: 0; }
+.page-hero-grid { display: grid; grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr); align-items: end; gap: clamp(24px, 3.5vw, 48px); }
+.page-hero-copy { padding-bottom: clamp(56px, 6.5vw, 92px); }
+.page-hero.has-team h1 { font-size: clamp(44px, 5vw, 76px); }
+.page-hero-team { margin: 0; align-self: end; display: flex; justify-content: flex-end; }
+.page-hero-team img { display: block; width: 100%; max-width: 680px; height: auto; -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); }
+@media (max-width: 980px) {
+  .page-hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .page-hero-copy { padding-bottom: 0; }
+  .page-hero-team { justify-content: center; }
+  .page-hero-team img { max-width: 600px; }
+}
 .crumb { color: #305b53; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
 .crumb a { text-decoration: underline; text-underline-offset: 4px; }
 .detail-grid { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: clamp(60px, 9vw, 150px); }

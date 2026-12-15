@@ -360,7 +360,27 @@ function ServiceDetail({ path }: { path: string }) {
 
 function About() {
   return <>
-    <PageHero eyebrow="Our story" title="Wellness from the root. Mind, body and spirit." text="We are whole life wellness coaches. Mental, emotional, physical and spiritual well-being belong together. At SOZO, personal guidance, holistic principles and modern wellness technology support a whole-person approach to your daily life." action/>
+    <section className="page-hero has-team">
+      <div className="container page-hero-grid">
+        <div className="page-hero-copy">
+          <span className="crumb"><Link href="/" data-testid="link-breadcrumb-home">Home</Link> / Our story</span>
+          <div style={{ marginTop: 32 }}><Eyebrow>Our story</Eyebrow></div>
+          <h1 className="serif fade-up">Wellness from the root. Mind, body and spirit.</h1>
+          <p className="fade-up delay-1">We are whole life wellness coaches. Mental, emotional, physical and spiritual well-being belong together. At SOZO, personal guidance, holistic principles and modern wellness technology support a whole-person approach to your daily life.</p>
+          <Link href="/request-assessment" className="btn btn-primary fade-up delay-2" data-testid="link-page-hero-request">{ASSESSMENT_CTA} <ArrowRight size={17}/></Link>
+        </div>
+        <figure className="page-hero-team fade-up delay-1">
+          <img
+            src="/images/team/sozo-team-transparent.png"
+            width={1616}
+            height={874}
+            alt="The SOZO Wellness Center team smiling together"
+            fetchPriority="high"
+            data-testid="img-about-hero-team"
+          />
+        </figure>
+      </div>
+    </section>
     <section className="split-feature"><div className="split-visual"><img src="/images/waiting-area.jpg" width="1024" height="768" alt="The welcoming waiting area at SOZO Wellness Center" loading="lazy"/><span className="image-caption">Welcome to SOZO · Serving The Villages</span></div><div className="split-content"><Eyebrow>Our name. Our purpose.</Eyebrow><h2 className="serif">To save, heal or make whole.</h2><p>Our name, SOZO, comes from an ancient Greek word. Its biblical roots speak to restoration of the whole person—not only physical healing, but emotional and spiritual renewal. That meaning shapes the way we welcome and listen to you.</p><p>Serving The Villages and nearby communities, we see wellness as more than the service you choose. Your experiences, relationships, beliefs and everyday life belong in the conversation. We bring warmth, honesty and respect to helping you explore your next step.</p></div></section>
     <WholePersonWellness/>
     <PerfectDayInvitation/>
