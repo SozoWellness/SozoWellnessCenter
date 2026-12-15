@@ -31,7 +31,7 @@ export function ProductsPartners() {
         </aside>
 
         <div className="pp-head">
-          <h2 id="pp-list-heading" className="section-title serif">Twelve partners, one whole-person approach.</h2>
+          <h2 id="pp-list-heading" className="section-title serif">Thirteen partners, one whole-person approach.</h2>
           <nav className="pp-index" aria-label="Jump to a partner">
             {partners.map(p => <a key={p.id} href={`#partner-${p.id}`} data-testid={`link-jump-${p.id}`}>{p.name}</a>)}
           </nav>

@@ -60,6 +60,10 @@ test('ASEA partner uses the approved product photo and preserves the referral li
   assert.match(html, /src="\/images\/partners\/olylife-p90-plus\.png"/);
   assert.match(html, /src="\/images\/partners\/olylife-qr-code\.png"/);
   assert.match(html, /href="https:\/\/sozo\.olylifeglobal\.com\/"/);
+  assert.match(html, /AO Scan/);
+  assert.match(html, /src="\/images\/partners\/ao-scan\.jpg"/);
+  assert.match(html, /src="\/images\/partners\/ao-scan-qr-code\.png"/);
+  assert.match(html, /href="https:\/\/shop\.solexnation\.com\/Darcelle"/);
   assert.doesNotMatch(html, /centropix|kloud/i);
 });
 

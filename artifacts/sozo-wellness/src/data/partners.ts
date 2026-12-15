@@ -25,6 +25,16 @@ export const partners: Partner[] = [
     href: 'https://antiagingbed.com/sozowellness',
   },
   {
+    id: 'ao-scan', name: 'AO Scan', category: 'Frequency & bioenergetic wellness',
+    description: 'Solex’s AO Scan technology offers mobile frequency-based wellness tools—including Inner-Voice, Quick Scans and SEFI—alongside Solex lifestyle and wellness products.',
+    recommendation: 'We recommend AO Scan for clients who want accessible, everyday frequency-focused wellness tools they can explore at home between visits at SOZO.',
+    image: '/images/partners/ao-scan.jpg', imageAlt: 'Hand holding a smartphone displaying the AO Scan mobile wellness interface',
+    href: 'https://shop.solexnation.com/Darcelle',
+    qrImage: '/images/partners/ao-scan-qr-code.png',
+    qrAlt: 'QR code for SOZO’s AO Scan affiliate store at shop.solexnation.com/Darcelle',
+    qrCaption: 'Scan with your phone camera to explore AO Scan & Solex products.',
+  },
+  {
     id: 'asea', name: 'ASEA', category: 'Cellular wellness',
     description: 'Redox-focused supplements and topical products developed around cellular wellness, vitality and healthy aging.',
     recommendation: 'We include ASEA for people interested in cellular wellness as part of a broader, inside-out approach to feeling their best.',
