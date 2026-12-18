@@ -1,3 +1,9 @@
+export type PartnerLink = {
+  label: string;
+  href: string;
+  variant?: 'primary' | 'outline';
+};
+
 export type Partner = {
   id: string;
   name: string;
@@ -7,6 +13,8 @@ export type Partner = {
   image: string;
   imageAlt: string;
   href?: string;
+  links?: PartnerLink[];
+  actionNote?: string;
   clinicOnly?: boolean;
   affiliate?: boolean;
   qrImage?: string;
@@ -78,6 +86,25 @@ export const partners: Partner[] = [
     recommendation: 'We recommend discussing H-Wave with our team if you are exploring non-invasive support for comfort and mobility. Purchase directly through SOZO.',
     image: '/images/clinic/h-wave-session.webp', imageAlt: 'A reclining visitor during an H-Wave session, with the device beside the chair',
     clinicOnly: true,
+  },
+  {
+    id: 'lifewave', name: 'LifeWave', category: 'Phototherapy patches',
+    description: 'Wearable, non-transdermal phototherapy wellness patches—including the X39 sleeve—designed to support everyday vitality, recovery and whole-body wellness without drugs or stimulants.',
+    recommendation: 'We include LifeWave for clients interested in simple, wearable light-based wellness tools they can use daily at home, with options to start as a Preferred Customer Plus (PC+) or enroll as a Brand Partner.',
+    image: '/images/partners/lifewave-x39.png', imageAlt: 'LifeWave X39 30-patch sleeve packaging and two wearable patches',
+    links: [
+      {
+        label: 'Enroll PC+ (1 Sleeve X39 Monthly)',
+        href: 'https://lifewave.com/SozoWellnessCenter/store/cart?prePopulatedCartID=234450',
+        variant: 'primary',
+      },
+      {
+        label: 'Enroll as a Brand Partner',
+        href: 'https://lifewave.com/SozoWellnessCenter/enrollment/packs',
+        variant: 'outline',
+      },
+    ],
+    actionNote: 'The Preferred Customer Plus (PC+) link opens a pre-populated cart with one sleeve of X39 on a monthly subscription—when prompted during checkout, please create a new account.',
   },
   {
     id: 'microdaily', name: 'MICRO-DAILY / ENGAGE', category: 'Foundational nutrition',

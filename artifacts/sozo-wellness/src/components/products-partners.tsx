@@ -31,7 +31,7 @@ export function ProductsPartners() {
         </aside>
 
         <div className="pp-head">
-          <h2 id="pp-list-heading" className="section-title serif">Thirteen partners, one whole-person approach.</h2>
+          <h2 id="pp-list-heading" className="section-title serif">Fourteen partners, one whole-person approach.</h2>
           <nav className="pp-index" aria-label="Jump to a partner">
             {partners.map(p => <a key={p.id} href={`#partner-${p.id}`} data-testid={`link-jump-${p.id}`}>{p.name}</a>)}
           </nav>
@@ -53,7 +53,23 @@ export function ProductsPartners() {
                   <p>{p.recommendation}</p>
                 </div>
                 <div className="pp-actions">
-                  {p.href ? (
+                  {p.links && p.links.length > 0 ? (
+                    <>
+                      {p.links.map((link, idx) => (
+                        <a
+                          key={link.href}
+                          className={`btn ${link.variant === 'outline' ? 'btn-outline' : 'btn-primary'}`}
+                          href={link.href}
+                          target="_blank"
+                          rel={p.affiliate === false ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
+                          data-testid={`link-partner-${p.id}-${idx + 1}`}
+                        >
+                          {link.label}<span className="sr-only"> (opens in a new tab{p.affiliate === false ? '' : ', affiliate link'})</span> <ArrowUpRight size={17} aria-hidden="true" />
+                        </a>
+                      ))}
+                      {p.actionNote && <p className="pp-action-note" data-testid={`note-partner-${p.id}`}>{p.actionNote}</p>}
+                    </>
+                  ) : p.href ? (
                     <a className="btn btn-primary" href={p.href} target="_blank" rel={p.affiliate === false ? 'noopener noreferrer' : 'sponsored noopener noreferrer'} data-testid={`link-partner-${p.id}`}>
                       Visit {p.name}<span className="sr-only"> (opens in a new tab{p.affiliate === false ? '' : ', affiliate link'})</span> <ArrowUpRight size={17} aria-hidden="true" />
                     </a>

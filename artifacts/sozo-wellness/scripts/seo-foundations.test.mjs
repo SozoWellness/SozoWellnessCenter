@@ -64,6 +64,10 @@ test('ASEA partner uses the approved product photo and preserves the referral li
   assert.match(html, /src="\/images\/partners\/ao-scan\.jpg"/);
   assert.match(html, /src="\/images\/partners\/ao-scan-qr-code\.png"/);
   assert.match(html, /href="https:\/\/shop\.solexnation\.com\/Darcelle"/);
+  assert.match(html, /LifeWave/);
+  assert.match(html, /src="\/images\/partners\/lifewave-x39\.png"/);
+  assert.match(html, /href="https:\/\/lifewave\.com\/SozoWellnessCenter\/store\/cart\?prePopulatedCartID=234450"/);
+  assert.match(html, /href="https:\/\/lifewave\.com\/SozoWellnessCenter\/enrollment\/packs"/);
   assert.doesNotMatch(html, /centropix|kloud/i);
 });
 

@@ -32,6 +32,7 @@
 .pp-qr img { flex: none; display: block; width: 88px; height: 88px; background: #ffffff; padding: 4px; border: 1px solid #e2e8e3; border-radius: 4px; }
 .pp-qr figcaption { margin: 0; color: #2d4e4a; font-size: 14px; line-height: 1.45; }
 .pp-exclusive { flex-basis: 100%; margin: 0; color: #1d5551; font-size: 16px; line-height: 1.6; }
+.pp-action-note { flex-basis: 100%; margin: 2px 0 0; max-width: 620px; color: #2d4e4a; font-size: 15px; line-height: 1.6; }
 .pp-contact { display: flex; flex-wrap: wrap; gap: 14px; }
 @media (max-width: 850px) {
   .pp-head { grid-template-columns: 1fr; gap: 28px; }
