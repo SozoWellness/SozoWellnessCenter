@@ -56,8 +56,8 @@ test('ASEA partner uses the approved product photo and preserves the referral li
   assert.match(html, /src="\/images\/partners\/asea-product-trio-kitchen\.png"/);
   assert.match(html, /href="https:\/\/aseaglobal\.com\/Darcelle"/);
   assert.doesNotMatch(html, /src="\/images\/partners\/asea\.jpg"/);
-  assert.match(html, /OlyLife P90 Plus PEMF/);
-  assert.match(html, /src="\/images\/partners\/olylife-p90-plus\.png"/);
+  assert.match(html, /OlyLife/);
+  assert.match(html, /src="\/images\/partners\/olylife-product-lineup\.png"/);
   assert.match(html, /src="\/images\/partners\/olylife-qr-code\.png"/);
   assert.match(html, /href="https:\/\/sozo\.olylifeglobal\.com\/"/);
   assert.match(html, /AO Scan/);
