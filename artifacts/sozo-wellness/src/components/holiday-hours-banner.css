@@ -1,0 +1,61 @@
+.hh-banner {
+  background: #144947;
+  color: #f6f3e8;
+  border-bottom: 2px solid #c99a6b;
+}
+
+.hh-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding-block: 12px;
+  flex-wrap: wrap;
+}
+
+.hh-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  background: #e8c9a8;
+  color: #123f3d;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex: none;
+}
+
+.hh-copy {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: #f3f6ee;
+  text-align: center;
+}
+
+.hh-copy strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hh-wish {
+  color: #f1d7b8;
+  font-style: italic;
+}
+
+@media (max-width: 760px) {
+  .hh-banner-inner {
+    justify-content: flex-start;
+    gap: 8px;
+    padding-block: 12px;
+  }
+
+  .hh-copy {
+    text-align: left;
+    font-size: 14.5px;
+  }
+}

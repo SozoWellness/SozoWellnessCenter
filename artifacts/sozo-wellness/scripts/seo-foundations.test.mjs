@@ -30,6 +30,9 @@ test('local business and website identities are accurate and linked', async () =
   assert.match(html, /src="\/images\/research\/8ightlabs-us-patent-12817321\.jpg"/);
   assert.match(html, /href="https:\/\/8ightlabs\.com\/"/);
   assert.match(html, /Research &amp; Development is coming soon to SOZO Wellness/);
+  assert.match(html, /Holiday Hours/);
+  assert.match(html, /Monday, January 4, 2027/);
+  assert.match(html, /Wishing you a happy and healthy holiday season/);
 });
 
 test('ASEA invitation has the confirmed event details and real RSVP links', async () => {
