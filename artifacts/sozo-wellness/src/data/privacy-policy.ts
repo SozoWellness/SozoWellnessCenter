@@ -5,8 +5,8 @@ export const privacyEffectiveDate = '2026-10-06';
 export const privacyContact = {
   name: 'Sozo Wellness Center',
   address: '5029 Co Rd 159, Wildwood, FL 34785',
-  phone: '352-488-9200',
-  telephone: 'tel:+13524889200',
+  phone: '352-802-2248',
+  telephone: 'tel:+13528022248',
   email: 'info@sozorootedwellness.com',
 };
 

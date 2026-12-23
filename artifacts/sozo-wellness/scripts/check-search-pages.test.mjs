@@ -49,7 +49,7 @@ test('publishes the approved policy with original privacy contacts and no review
   for (const text of [
     '<title>Privacy Policy | SOZO Wellness Center</title>',
     'dateTime="2026-10-06"', 'October 6, 2026',
-    '5029 Co Rd 159, Wildwood, FL 34785', '352-488-9200',
+    '5029 Co Rd 159, Wildwood, FL 34785', '352-802-2248',
     'mailto:info@sozorootedwellness.com',
     'Meta Pixel is not currently installed', 'We do not sell or rent your personal information',
     'Automated enquiry routing and email subscriptions are not currently enabled',
