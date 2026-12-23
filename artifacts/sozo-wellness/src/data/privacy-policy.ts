@@ -4,7 +4,7 @@ export const privacyEffectiveDate = '2026-10-06';
 
 export const privacyContact = {
   name: 'Sozo Wellness Center',
-  address: '7330 Powell Road, Wildwood, FL 34785',
+  address: '5029 Co Rd 159, Wildwood, FL 34785',
   phone: '352-488-9200',
   telephone: 'tel:+13524889200',
   email: 'info@sozorootedwellness.com',

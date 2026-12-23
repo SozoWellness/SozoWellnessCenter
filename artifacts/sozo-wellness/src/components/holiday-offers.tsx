@@ -306,7 +306,7 @@ export function HolidayOffersPage() {
         <p className="lead">These special offers are available for a limited time during our Black Friday promotion.</p>
         <address>
           <strong>Sozo Wellness Center of The Villages</strong><br />
-          5029 CR 159, Wildwood, FL 34785<br />
+          5029 Co Rd 159, Wildwood, FL 34785<br />
           <a href={PHONE_HREF} data-testid="link-footer-phone">352-802-2248</a><br />
           <a href={BASE} data-testid="link-footer-website">SozoRootedWellness.com</a>
         </address>

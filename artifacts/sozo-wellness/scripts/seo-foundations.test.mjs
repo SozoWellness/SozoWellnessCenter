@@ -41,10 +41,10 @@ test('ASEA invitation has the confirmed event details and real RSVP links', asyn
   assert.match(html, /Wednesday, December 2, 2026/);
   assert.match(html, /2026-12-02T17:30-05:00/);
   assert.match(html, /2026-12-02T19:00-05:00/);
-  assert.match(html, /5029 CR 159, Wildwood, FL 34785/);
+  assert.match(html, /5029 Co Rd 159, Wildwood, FL 34785/);
   assert.doesNotMatch(html, /6029/);
   assert.match(html, /href="tel:\+13528022248"/);
-  assert.match(html, /query=5029\+CR\+159\+Wildwood\+FL\+34785/);
+  assert.match(html, /query=5029\+County\+Road\+159\+Wildwood\+FL\+34785/);
   assert.match(html, /href="https:\/\/drive\.google\.com\/uc\?export=download&amp;id=1G3ymCY0jNBRfAW-o4XRBpiMxlGF2HDqi"/);
   assert.match(html, /Download flyer \(PNG\)/);
   assert.match(html, /Leisa Bodway/);

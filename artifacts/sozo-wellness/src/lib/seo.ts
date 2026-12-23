@@ -35,7 +35,7 @@ export function pageStructuredData({ path, title, description, indexable }: Page
       image: `${SITE_URL}/images/hyperbaric-chamber.png`,
       description: 'Whole-person wellness coaching, assessments and complementary therapies in Wildwood, serving The Villages, Florida.',
       telephone: '+1-352-802-2248', email: 'info@sozorootedwellness.com',
-      address: { '@type': 'PostalAddress', streetAddress: '5029 Co Rd 159', addressLocality: 'Wildwood', addressRegion: 'FL', postalCode: '34785', addressCountry: 'US' },
+      address: { '@type': 'PostalAddress', streetAddress: '5029 County Road 159', addressLocality: 'Wildwood', addressRegion: 'FL', postalCode: '34785', addressCountry: 'US' },
       areaServed: [{ '@type': 'Place', name: 'The Villages, Florida' }, { '@type': 'Place', name: 'Wildwood, Florida' }],
     },
     { '@type': 'WebSite', '@id': websiteId, url: `${SITE_URL}/`, name: 'SOZO Wellness Center', publisher: { '@id': businessId }, inLanguage: 'en-US' },

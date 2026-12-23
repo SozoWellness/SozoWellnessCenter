@@ -3,7 +3,7 @@ import { CalendarDays, Check, Clock, Download, MapPin, Navigation, Phone } from 
 import './asea-learning-session.css';
 
 const TEL = 'tel:+13528022248';
-const MAPS = 'https://www.google.com/maps/search/?api=1&query=5029+CR+159+Wildwood+FL+34785';
+const MAPS = 'https://www.google.com/maps/search/?api=1&query=5029+County+Road+159+Wildwood+FL+34785';
 const FLYER = 'https://drive.google.com/uc?export=download&id=1G3ymCY0jNBRfAW-o4XRBpiMxlGF2HDqi';
 
 const topics = [
@@ -55,7 +55,7 @@ export function AseaLearningSessionPage() {
         <div>
           <span className="ai-label"><MapPin size={17} aria-hidden="true" /> Location</span>
           <p className="ai-big">SOZO Wellness Center</p>
-          <address className="ai-small" style={{ fontStyle: 'normal' }} data-testid="text-event-address">5029 CR 159, Wildwood, FL 34785<br /><a href={MAPS} target="_blank" rel="noopener noreferrer" data-testid="link-directions-card">Open in Google Maps</a></address>
+          <address className="ai-small" style={{ fontStyle: 'normal' }} data-testid="text-event-address">5029 Co Rd 159, Wildwood, FL 34785<br /><a href={MAPS} target="_blank" rel="noopener noreferrer" data-testid="link-directions-card">Open in Google Maps</a></address>
         </div>
       </div>
     </div>
